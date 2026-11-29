@@ -281,6 +281,49 @@ def test_d7_001_consensus_preserves_pcq_core_score_on_gnina_failed_parent(tmp_pa
     assert legacy_scores["synth_gnina_failed"].scored is True
     assert legacy_scores["synth_gnina_failed"].oriented_score == pytest.approx(expected_core_score)
 
+    # Evaluator v2.0.1 regression: real Export v5 record.json serializes PoseComplexIdentity
+    # fields without the Python @property complex_identity_sha256; secondary rankings must
+    # still match recorded pose_quality_assessments by derived canonical_contract_sha256.
+    pb_dir = tmp_path / "secondary_pb_derived_sha"
+    with zipfile.ZipFile(bundle_zip) as zf:
+        zf.extractall(pb_dir)
+    pb_manifest = json.loads((pb_dir / "manifest.json").read_text(encoding="utf-8"))
+    pb_manifest.pop("bundle_files", None)
+    core_sel_full1 = core_by_pid["synth_full_1"].selected_pose_complex
+    core_sel_failed = core_by_pid["synth_gnina_failed"].selected_pose_complex
+    assert core_sel_full1 is not None and core_sel_failed is not None
+    pq_dir = pb_dir / "evidence" / "pose_quality"
+    pq_dir.mkdir(parents=True, exist_ok=True)
+    pq_entries = []
+    for aid, lig, csha, st in (
+        ("pq-1", "synth_full_1", core_sel_full1.complex_identity_sha256, "pass"),
+        ("pq-2", "synth_gnina_failed", core_sel_failed.complex_identity_sha256, "fail"),
+    ):
+        blob_bytes = json.dumps({"assessment_id": aid, "overall_status": st}).encode("utf-8")
+        rel = f"evidence/pose_quality/{aid}.json"
+        (pb_dir / rel).write_bytes(blob_bytes)
+        pq_entries.append(
+            {
+                "assessment_id": aid,
+                "ligand_id": lig,
+                "pose_complex_sha256": csha,
+                "overall_status": st,
+                "path": rel,
+                "sha256": sha256(blob_bytes).hexdigest(),
+                "size_bytes": len(blob_bytes),
+            }
+        )
+    pb_manifest["recorded_evidence"]["pose_quality_assessments"] = pq_entries
+    pb_manifest["counts"]["pose_quality_assessment_count"] = len(pq_entries)
+    (pb_dir / "manifest.json").write_text(
+        json.dumps(pb_manifest, indent=2), encoding="utf-8"
+    )
+    pb_core_scores, _ = evaluator.load_ankora_export_scores(
+        pb_dir, score_column="pcq_core_score", higher_is_better=True
+    )
+    assert pb_core_scores["synth_full_1"].posebusters_pass is True
+    assert pb_core_scores["synth_gnina_failed"].posebusters_pass is False
+
 
 def test_d5_003_d7_002_canceled_batch_export_verifies_and_reports_methods(tmp_path: Path) -> None:
     """D5-003 / D7-002: Canceled Vina batch emits counts['canceled'] + status='canceled',

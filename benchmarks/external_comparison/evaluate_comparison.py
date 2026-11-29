@@ -38,7 +38,7 @@ from protocol_manifest import (
 
 REPO_ROOT = _THIS_DIR.parents[1]
 VERIFIER_PATH = REPO_ROOT / "scripts" / "verify_export_bundle.py"
-EVALUATOR_VERSION = "2.0.0"
+EVALUATOR_VERSION = "2.0.1"
 
 _SECONDARY_CONSENSUS_RANKING_KEYS: dict[str, str] = {
     "pcq_core_score": "core_ranking",
@@ -135,6 +135,21 @@ def _load_secondary_consensus_entries(
             sha = pose_complex.get("complex_identity_sha256")
             if isinstance(sha, str) and sha.strip():
                 pose_sha = sha.strip()
+            elif pose_complex:
+                # Real Export v5 PoseComplexIdentity JSON omits the Python @property
+                # complex_identity_sha256; derive canonical_contract_sha256 verbatim.
+                try:
+                    canonical = json.dumps(
+                        pose_complex,
+                        sort_keys=True,
+                        separators=(",", ":"),
+                        ensure_ascii=False,
+                        allow_nan=False,
+                    )
+                except (TypeError, ValueError):
+                    canonical = ""
+                if canonical:
+                    pose_sha = hashlib.sha256(canonical.encode("utf-8")).hexdigest()
         fcodes = entry.get("failure_or_exclusion_codes")
         fcode: str | None = None
         if isinstance(fcodes, list):
