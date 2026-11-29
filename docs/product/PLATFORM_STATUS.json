@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "synchronized_on": "2026-11-25",
+  "synchronized_on": "2026-11-28",
   "platforms": [
     {
       "platform_id": "windows_x86_64",
@@ -54,7 +54,8 @@
         "docs/validation/V02_OFFLINE_INSTALLER_ATTESTATION_POST_BENCHMARK.md",
         "docs/validation/V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md",
         "docs/validation/V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md",
-        "docs/validation/V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md"
+        "docs/validation/V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md",
+        "docs/validation/V02_POST_AUDIT_3EB0CB6_EVALUATOR_V2_RECONCILIATION.md"
       ]
     },
     {

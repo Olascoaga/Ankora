@@ -44,4 +44,5 @@ memory/
 /docs/validation/AUDIT_ADVERSARIAL.md
 build/pytest-tmp/
 build/test-runs/
+build/zenodo-v02-benchmarks-*/
 docs/design/proposals/

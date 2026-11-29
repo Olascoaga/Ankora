@@ -2,7 +2,7 @@
 
 <!-- Generated from PLATFORM_STATUS.json by scripts/check_platform_docs.py; checked by CI. -->
 
-Last synchronized: `2026-11-25`
+Last synchronized: `2026-11-28`
 
 Ankora separates **implementation**, **offline packaging**, **engineering evidence**, and
 **distribution status** so capabilities implemented in source are neither hidden behind
@@ -21,7 +21,7 @@ Frozen scientific benchmark boundaries remain governed separately by
 ### Primary platform evidence
 
 - **Windows 11 x64 (`private_beta`):** [`PRIVATE_BETA_SLIM_INSTALLER_2026-10-20.md`](../validation/PRIVATE_BETA_SLIM_INSTALLER_2026-10-20.md), [`PRIVATE_BETA_INSTALLER_2026-10-15.md`](../validation/PRIVATE_BETA_INSTALLER_2026-10-15.md), [`V02_OFFLINE_INSTALLER_ATTESTATION_POST_BENCHMARK.md`](../validation/V02_OFFLINE_INSTALLER_ATTESTATION_POST_BENCHMARK.md)
-- **Linux x86_64 (Ubuntu 24.04 LTS reference) (`release_candidate`):** [`LINUX_OFFLINE_PACKAGE_SMOKE.md`](../validation/LINUX_OFFLINE_PACKAGE_SMOKE.md), [`LINUX_NATIVE_WORKSTATION_PROTOCOL.md`](../validation/LINUX_NATIVE_WORKSTATION_PROTOCOL.md), [`V02_OFFLINE_INSTALLER_ATTESTATION_POST_BENCHMARK.md`](../validation/V02_OFFLINE_INSTALLER_ATTESTATION_POST_BENCHMARK.md), [`V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md`](../validation/V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md), [`V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md`](../validation/V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md), [`V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md`](../validation/V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md)
+- **Linux x86_64 (Ubuntu 24.04 LTS reference) (`release_candidate`):** [`LINUX_OFFLINE_PACKAGE_SMOKE.md`](../validation/LINUX_OFFLINE_PACKAGE_SMOKE.md), [`LINUX_NATIVE_WORKSTATION_PROTOCOL.md`](../validation/LINUX_NATIVE_WORKSTATION_PROTOCOL.md), [`V02_OFFLINE_INSTALLER_ATTESTATION_POST_BENCHMARK.md`](../validation/V02_OFFLINE_INSTALLER_ATTESTATION_POST_BENCHMARK.md), [`V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md`](../validation/V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md), [`V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md`](../validation/V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md), [`V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md`](../validation/V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md), [`V02_POST_AUDIT_3EB0CB6_EVALUATOR_V2_RECONCILIATION.md`](../validation/V02_POST_AUDIT_3EB0CB6_EVALUATOR_V2_RECONCILIATION.md)
 
 ## Docking engines and scoring boundaries
 
