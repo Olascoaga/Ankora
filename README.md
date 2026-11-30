@@ -22,7 +22,7 @@
   <a href="docs/Ankora-User-Guide.pdf"><strong>Illustrated PDF</strong></a> ·
   <a href="#external-benchmarks-adr-031"><strong>Benchmarks</strong></a> ·
   <a href="docs/product/PLATFORM_STATUS.md"><strong>Platform matrix</strong></a> ·
-  <a href="docs/validation/INDEX.md"><strong>146-record index</strong></a> ·
+  <a href="docs/validation/INDEX.md"><strong>148-record index</strong></a> ·
   <a href="#installation"><strong>Installation</strong></a>
 </p>
 
@@ -181,9 +181,9 @@ trade-offs are published verbatim**:
 
 Full per-target tables, bootstrap confidence intervals, SHA-256 export bundle
 identities, and negative/null verdicts:
-- **Multi-target holo vs. `DockM8 v1.1.1` (Record `143`):** [`V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md`](docs/validation/V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md) (first single-target `ESR_antago` baseline + 3 live fixes in Record `142`: [`V02_EXTERNAL_BENCHMARK_ESR1_ANT_VS_DOCKM8.md`](docs/validation/V02_EXTERNAL_BENCHMARK_ESR1_ANT_VS_DOCKM8.md))
-- **Induced-fit `FlexRes` vs. `DockM8 v1.1.1` (Record `144`):** [`V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md`](docs/validation/V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md)
-- **Full holo + `FlexRes` suite vs. `AMDockVS v0.14.1` (Record `146`):** [`V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md`](docs/validation/V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md)
+- **Post-audit `3eb0cb6` / evaluator `v2.0.1` canonical reconciliation (Record `147`):** [`V02_POST_AUDIT_3EB0CB6_EVALUATOR_V2_RECONCILIATION.md`](docs/validation/V02_POST_AUDIT_3EB0CB6_EVALUATOR_V2_RECONCILIATION.md)
+- **Preprint `v1.0` freeze & Zenodo benchmark archive audit (Record `148`):** [`V02_PREPRINT_V1_0_FREEZE_AND_ZENODO_ARCHIVE_AUDIT.md`](docs/validation/V02_PREPRINT_V1_0_FREEZE_AND_ZENODO_ARCHIVE_AUDIT.md) · **Zenodo evidence archive (340 inner files, 8 verified Export v5 ZIPs, standalone verifier & evaluator):** [https://doi.org/10.5281/zenodo.24668849](https://doi.org/10.5281/zenodo.24668849)
+- **Historical pre-audit records (preserved immutable):** Multi-target holo vs. `DockM8 v1.1.1` (Record `143`: [`V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md`](docs/validation/V02_EXTERNAL_BENCHMARK_MULTITARGET_VS_DOCKM8.md); initial `ESR_antago` Record `142`: [`V02_EXTERNAL_BENCHMARK_ESR1_ANT_VS_DOCKM8.md`](docs/validation/V02_EXTERNAL_BENCHMARK_ESR1_ANT_VS_DOCKM8.md)), induced-fit `FlexRes` vs. `DockM8` (Record `144`: [`V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md`](docs/validation/V02_EXTERNAL_BENCHMARK_INDUCED_FIT_FLEXRES_VS_DOCKM8.md)), and full holo + `FlexRes` suite vs. `AMDockVS v0.14.1` (Record `146`: [`V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md`](docs/validation/V02_EXTERNAL_BENCHMARK_VS_AMDOCKVS.md)).
 
 ---
 

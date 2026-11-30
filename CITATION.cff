@@ -2,14 +2,15 @@
 # https://citation-file-format.github.io
 #
 # GitHub reads this file and offers "Cite this repository" on the repository
-# page, in APA and BibTeX. Update `version` and `date-released` with each
-# tagged release so a published result names the version that produced it.
+# page, in APA and BibTeX. Update `version`, `commit`, and `date-released`
+# when a public tagged release is cut so published results name the exact build.
 cff-version: 1.2.0
 title: Ankora
 message: >-
-  If you use Ankora in work you publish, please cite it using this metadata,
-  naming the version or commit that produced your results alongside the
-  underlying scientific tools executed.
+  If you use Ankora in work you publish, please cite this software using the
+  evaluated commit or tagged release alongside the underlying scientific tools
+  executed. The accompanying v0.2 two-axis external benchmark evidence archive
+  is deposited on Zenodo at https://doi.org/10.5281/zenodo.24668849.
 type: software
 authors:
   - family-names: Olascoaga
@@ -30,10 +31,16 @@ abstract: >-
   ProLIF geometric interaction rules, opt-in hit-to-analog expansion, gap-marked
   Methods drafts, and standalone Export v5/v6 archive verification.
 version: 0.2.0-rc.1
-date-released: '2026-11-28'
+commit: 3eb0cb63230d8b993f0be9a06eaa46d02849be54
 license: MIT
 repository-code: 'https://github.com/Olascoaga/Ankora'
 url: 'https://olascoaga.github.io/ankora-website/'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24668849
+    description: >-
+      Zenodo two-axis external benchmark evidence archive for Ankora v0.2
+      (evaluated codebase 3eb0cb6 / evaluator v2.0.1, version benchmark-3eb0cb6).
 keywords:
   - molecular docking
   - virtual screening
