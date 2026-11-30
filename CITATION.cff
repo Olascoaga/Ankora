@@ -17,27 +17,29 @@ authors:
     email: olaskuaga@gmail.com
     orcid: 'https://orcid.org/0009-0008-5522-7938'
 abstract: >-
-  Ankora is a local-first desktop workbench for molecular docking and virtual
-  screening on Windows and Linux that keeps the scientist in control of every
-  inspection, preparation, execution and review decision. It preserves imported
-  structures and compound libraries unchanged, requires each chemical and
-  microstate decision to be explicit rather than inferred, and records the
-  SHA-256 provenance of every transformation. Docking runs locally against
-  AutoDock Vina, AutoDock4 CPU and AutoDock-GPU over immutable AutoGrid4 maps,
-  and (on Linux) GNINA 1.3.3 convolutional neural-network scoring, refinement
-  and ensembles without pooling incompatible scoring scales. Results, in-place
-  crystallographic redocking validation, exact-pose ProLIF interaction analysis
-  and reproducible campaign bundles are recorded per project, and Ankora renders
-  only the Methods prose a campaign's own verified records support — flagging
-  unrecorded details explicitly rather than inventing text.
-version: 0.1.0
-date-released: '2026-08-31'
+  Ankora is an offline desktop workbench for molecular docking, pose-concordant
+  rank-space consensus, and reproducible virtual screening on Windows 11 and
+  Linux x86_64. It preserves imported structures and compound libraries unchanged,
+  requires researcher-authorized receptor and ligand microstate decisions under
+  create-only SHA-256 lineage with directed stale execution blocking, and runs
+  AutoDock Vina 1.2.7, AutoDock4 4.2.6, AutoDock-GPU 1.6, and Linux GNINA 1.3.3
+  with rigid or bounded flexible side chains without pooling incompatible raw
+  score units. Same-geometry cross-evaluation powers Pose-Concordant Quantile
+  (PC-Q Core, PC-Q Neural) and Exponential (PC-ECR) consensus rankings alongside
+  coupled-complex PoseBusters 0.6.5 auditing, dual MMFF94s conformational strain,
+  ProLIF geometric interaction rules, opt-in hit-to-analog expansion, gap-marked
+  Methods drafts, and standalone Export v5/v6 archive verification.
+version: 0.2.0-rc.1
+date-released: '2026-11-28'
 license: MIT
 repository-code: 'https://github.com/Olascoaga/Ankora'
 url: 'https://olascoaga.github.io/ankora-website/'
 keywords:
   - molecular docking
   - virtual screening
+  - consensus scoring
+  - receptor flexibility
+  - PoseBusters
   - structure-based drug design
   - reproducibility
   - provenance
